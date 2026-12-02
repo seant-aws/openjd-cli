@@ -1,3 +1,11 @@
+## 0.11.0 (2026-12-02)
+
+
+### Features
+* Require openjd-sessions 0.17 and openjd-model 0.19 (#18) ([`be5799a`](https://github.com/seant-aws/openjd-cli/commit/be5799add186f29e3de644005992137bf06f66b3))
+* Require openjd-model 0.17 and openjd-sessions 0.16 (#16) ([`a106ed0`](https://github.com/seant-aws/openjd-cli/commit/a106ed049fe4dc1426323c89924e696717faea9f))
+
+
 ## 0.10.0 (2026-11-20)
 
 
