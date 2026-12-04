@@ -263,7 +263,7 @@ class LocalSession:
 
     def _sigint_handler(self, signum: int, frame: Optional[FrameType]) -> None:
         """Signal handler that is invoked when the process receives a SIGINT/SIGTERM"""
-        LOG.info("Interruption signal recieved.")
+        LOG.info("Interruption signal received.")
         self.cancel()
 
     def run_environment_enters(
