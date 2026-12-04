@@ -1,3 +1,10 @@
+## 0.12.1 (2026-12-04)
+
+
+### Bug Fixes
+* spell 'received' correctly in the interruption log message ([`8dac255`](https://github.com/seant-aws/openjd-cli/commit/8dac255e1c6f7be1745198cbf3062829073ff9d3))
+
+
 ## 0.12.0 (2026-12-04)
 
 
