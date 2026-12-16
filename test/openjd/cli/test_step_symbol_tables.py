@@ -72,7 +72,7 @@ def _local_session(job, parameters, step_symbol_tables, session_id: str) -> Loca
         session_id=session_id,
         step_symbol_tables=step_symbol_tables,
         revision_extensions=RevisionExtensions(
-            spec_rev=job.revision, supported_extensions=list(job.extensions or [])
+            spec_rev=job.revision, extensions=list(job.extensions or [])
         ),
     )
 

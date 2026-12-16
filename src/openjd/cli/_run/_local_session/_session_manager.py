@@ -140,7 +140,7 @@ class LocalSession:
         should_print_logs: bool = True,
         retain_working_dir: bool = False,
         revision_extensions: RevisionExtensions = RevisionExtensions(
-            spec_rev=SpecificationRevision.v2023_09, supported_extensions=SUPPORTED_EXTENSIONS
+            spec_rev=SpecificationRevision.v2023_09, extensions=SUPPORTED_EXTENSIONS
         ),
     ):
         self.session_id = session_id
