@@ -1,3 +1,11 @@
+## 0.14.1 (2026-12-16)
+
+
+
+### Bug Fixes
+* pass extensions to RevisionExtensions after openjd-model 0.24.0 ([`427b707`](https://github.com/seant-aws/openjd-cli/commit/427b707ffea07f2e82b48b5f0865aa2938964781))
+
+
 ## 0.14.0 (2026-12-11)
 
 
