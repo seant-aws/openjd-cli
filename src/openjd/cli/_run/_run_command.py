@@ -336,7 +336,7 @@ def _run_local_session(
     should_print_logs: bool = True,
     retain_working_dir: bool = False,
     revision_extensions: RevisionExtensions = RevisionExtensions(
-        spec_rev=SpecificationRevision.v2023_09, supported_extensions=[]
+        spec_rev=SpecificationRevision.v2023_09, extensions=[]
     ),
 ) -> OpenJDCliResult:
     """
@@ -574,7 +574,7 @@ def do_run(args: Namespace) -> OpenJDCliResult:
             if ext_name not in declared_extensions:
                 declared_extensions.append(ext_name)
     revision_extensions = RevisionExtensions(
-        spec_rev=the_job.revision, supported_extensions=declared_extensions
+        spec_rev=the_job.revision, extensions=declared_extensions
     )
 
     return _run_local_session(
